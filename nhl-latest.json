@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "fetchedAt": "2026-11-29T21:38:14Z",
+  "fetchedAt": "2026-11-29T22:18:52Z",
   "games": [
     {
       "gameId": "2026020415",
@@ -1569,6 +1569,116 @@
           "videoId": "6409001791112",
           "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409001791112",
           "fallbackUrl": "https://nhl.com/video/edm-sea-draisaitl-scores-goal-6409001791112"
+        }
+      ]
+    },
+    {
+      "gameId": "2026020428",
+      "homeTeam": "CHI",
+      "awayTeam": "MIN",
+      "homeScore": 3,
+      "awayScore": 2,
+      "gameState": "OFF",
+      "periodType": "REG",
+      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409017972112",
+      "goals": [
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "04:02",
+          "teamAbbrev": "CHI",
+          "scorer": "Teuvo Teravainen",
+          "scorerSeasonTotal": 3,
+          "assists": [
+            "Anton Frondell"
+          ],
+          "homeScore": 1,
+          "awayScore": 0,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "backhand",
+          "videoId": "6409016822112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409016822112",
+          "fallbackUrl": "https://nhl.com/video/min-chi-teravainen-scores-goal-against-filip-gustavsson-6409016822112"
+        },
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "10:13",
+          "teamAbbrev": "CHI",
+          "scorer": "Teuvo Teravainen",
+          "scorerSeasonTotal": 4,
+          "assists": [
+            "Sam Rinzel",
+            "Frank Nazar"
+          ],
+          "homeScore": 2,
+          "awayScore": 0,
+          "strength": "PP",
+          "emptyNet": false,
+          "shotType": "slap",
+          "videoId": "6409015051112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409015051112",
+          "fallbackUrl": "https://nhl.com/video/min-chi-teravainen-scores-ppg-against-filip-gustavsson-6409015051112"
+        },
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "16:33",
+          "teamAbbrev": "MIN",
+          "scorer": "Michael McCarron",
+          "scorerSeasonTotal": 5,
+          "assists": [
+            "Blake Coleman"
+          ],
+          "homeScore": 2,
+          "awayScore": 1,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409017143112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409017143112",
+          "fallbackUrl": "https://nhl.com/video/min-chi-mccarron-scores-goal-against-spencer-knight-6409017143112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "13:07",
+          "teamAbbrev": "MIN",
+          "scorer": "Jonas Brodin",
+          "scorerSeasonTotal": 1,
+          "assists": [
+            "Ryan Hartman",
+            "Maxim Shabanov"
+          ],
+          "homeScore": 2,
+          "awayScore": 2,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409017364112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409017364112",
+          "fallbackUrl": "https://nhl.com/video/min-chi-brodin-scores-goal-against-spencer-knight-6409017364112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "16:23",
+          "teamAbbrev": "CHI",
+          "scorer": "Wyatt Kaiser",
+          "scorerSeasonTotal": 3,
+          "assists": [
+            "Teuvo Teravainen",
+            "Andrew Mangiapane"
+          ],
+          "homeScore": 3,
+          "awayScore": 2,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409018386112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409018386112",
+          "fallbackUrl": "https://nhl.com/video/min-chi-kaiser-scores-goal-against-filip-gustavsson-6409018386112"
         }
       ]
     }
