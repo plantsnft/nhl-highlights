@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "fetchedAt": "2026-12-01T04:35:02Z",
+  "fetchedAt": "2026-12-01T06:15:01Z",
   "games": [
     {
       "gameId": "2026020428",
@@ -872,6 +872,37 @@
           "videoId": "6409070456112",
           "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409070456112",
           "fallbackUrl": "https://nhl.com/video/chi-wpg-frondell-scores-goal-against-stuart-skinner-6409070456112"
+        }
+      ]
+    },
+    {
+      "gameId": "2026020435",
+      "homeTeam": "UTA",
+      "awayTeam": "MTL",
+      "homeScore": 1,
+      "awayScore": 0,
+      "gameState": "OFF",
+      "periodType": "OT",
+      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409072251112",
+      "goals": [
+        {
+          "period": 4,
+          "periodType": "OT",
+          "timeInPeriod": "03:52",
+          "teamAbbrev": "UTA",
+          "scorer": "Vincent Trocheck",
+          "scorerSeasonTotal": 7,
+          "assists": [
+            "Dylan Guenther"
+          ],
+          "homeScore": 1,
+          "awayScore": 0,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "slap",
+          "videoId": "6409072247112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409072247112",
+          "fallbackUrl": "https://nhl.com/video/mtl-uta-trocheck-scores-goal-against-jacob-fowler-6409072247112"
         }
       ]
     }
