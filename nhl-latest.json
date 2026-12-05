@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "fetchedAt": "2026-12-05T21:49:28Z",
+  "fetchedAt": "2026-12-05T22:30:14Z",
   "games": [
     {
       "gameId": "2026020460",
@@ -936,6 +936,77 @@
           "videoId": "6409323548112",
           "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409323548112",
           "fallbackUrl": "https://nhl.com/video/fla-mtl-kapanen-scores-empty-net-goal-6409323548112"
+        }
+      ]
+    },
+    {
+      "gameId": "2026020466",
+      "homeTeam": "NSH",
+      "awayTeam": "CBJ",
+      "homeScore": 1,
+      "awayScore": 2,
+      "gameState": "OFF",
+      "periodType": "REG",
+      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409327117112",
+      "goals": [
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "00:50",
+          "teamAbbrev": "NSH",
+          "scorer": "Filip Forsberg",
+          "scorerSeasonTotal": 12,
+          "assists": [
+            "Roman Josi",
+            "Steven Stamkos"
+          ],
+          "homeScore": 1,
+          "awayScore": 0,
+          "strength": "PP",
+          "emptyNet": false,
+          "shotType": "deflected",
+          "videoId": "6409322771112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409322771112",
+          "fallbackUrl": "https://nhl.com/video/cbj-nsh-forsberg-scores-ppg-against-cam-talbot-6409322771112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "15:35",
+          "teamAbbrev": "CBJ",
+          "scorer": "Valeri Nichushkin",
+          "scorerSeasonTotal": 3,
+          "assists": [
+            "Dmitri Voronkov"
+          ],
+          "homeScore": 1,
+          "awayScore": 1,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409324203112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409324203112",
+          "fallbackUrl": "https://nhl.com/video/cbj-nsh-nichushkin-scores-goal-against-juuse-saros-6409324203112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "15:09",
+          "teamAbbrev": "CBJ",
+          "scorer": "Valeri Nichushkin",
+          "scorerSeasonTotal": 4,
+          "assists": [
+            "Adam Fantilli",
+            "Damon Severson"
+          ],
+          "homeScore": 1,
+          "awayScore": 2,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409326411112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409326411112",
+          "fallbackUrl": "https://nhl.com/video/cbj-nsh-nichushkin-scores-goal-against-juuse-saros-6409326411112"
         }
       ]
     }
