@@ -1,626 +1,7 @@
 {
-  "date": "2026-12-04",
-  "fetchedAt": "2026-12-05T22:30:14Z",
+  "date": "2026-12-05",
+  "fetchedAt": "2026-12-06T21:43:22Z",
   "games": [
-    {
-      "gameId": "2026020460",
-      "homeTeam": "NYI",
-      "awayTeam": "SJS",
-      "homeScore": 2,
-      "awayScore": 3,
-      "gameState": "OFF",
-      "periodType": "REG",
-      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409298864112",
-      "goals": [
-        {
-          "period": 1,
-          "periodType": "REG",
-          "timeInPeriod": "08:22",
-          "teamAbbrev": "NYI",
-          "scorer": "Emil Heineman",
-          "scorerSeasonTotal": 4,
-          "assists": [
-            "Logan Stanley",
-            "Mathew Barzal"
-          ],
-          "homeScore": 1,
-          "awayScore": 0,
-          "strength": "EV",
-          "emptyNet": false,
-          "shotType": "snap",
-          "videoId": "6409293798112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409293798112",
-          "fallbackUrl": "https://nhl.com/video/emil-heineman-with-a-goal-vs-san-jose-sharks-6409293798112"
-        },
-        {
-          "period": 2,
-          "periodType": "REG",
-          "timeInPeriod": "10:07",
-          "teamAbbrev": "SJS",
-          "scorer": "Mason Marchment",
-          "scorerSeasonTotal": 8,
-          "assists": [
-            "Sam Dickinson"
-          ],
-          "homeScore": 1,
-          "awayScore": 1,
-          "strength": "EV",
-          "emptyNet": false,
-          "shotType": "backhand",
-          "videoId": "6409295210112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409295210112",
-          "fallbackUrl": "https://nhl.com/video/sjs-nyi-marchment-scores-goal-against-semyon-varlamov-6409295210112"
-        },
-        {
-          "period": 2,
-          "periodType": "REG",
-          "timeInPeriod": "15:30",
-          "teamAbbrev": "SJS",
-          "scorer": "Macklin Celebrini",
-          "scorerSeasonTotal": 15,
-          "assists": [
-            "Ivar Stenberg",
-            "Luca Cagnoni"
-          ],
-          "homeScore": 1,
-          "awayScore": 2,
-          "strength": "PP",
-          "emptyNet": false,
-          "shotType": "wrist",
-          "videoId": "6409296987112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409296987112",
-          "fallbackUrl": "https://nhl.com/video/sjs-nyi-celebrini-scores-ppg-against-semyon-varlamov-6409296987112"
-        },
-        {
-          "period": 2,
-          "periodType": "REG",
-          "timeInPeriod": "19:21",
-          "teamAbbrev": "SJS",
-          "scorer": "Mason Marchment",
-          "scorerSeasonTotal": 9,
-          "assists": [
-            "Darnell Nurse",
-            "Michael Kesselring"
-          ],
-          "homeScore": 1,
-          "awayScore": 3,
-          "strength": "EV",
-          "emptyNet": false,
-          "shotType": "snap",
-          "videoId": "6409294334112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409294334112",
-          "fallbackUrl": "https://nhl.com/video/sjs-nyi-marchment-scores-goal-against-semyon-varlamov-6409294334112"
-        },
-        {
-          "period": 3,
-          "periodType": "REG",
-          "timeInPeriod": "04:43",
-          "teamAbbrev": "NYI",
-          "scorer": "Mathew Barzal",
-          "scorerSeasonTotal": 3,
-          "assists": [
-            "Bo Horvat",
-            "Matias Maccelli"
-          ],
-          "homeScore": 2,
-          "awayScore": 3,
-          "strength": "PP",
-          "emptyNet": false,
-          "shotType": "bat",
-          "videoId": "6409296041112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409296041112",
-          "fallbackUrl": "https://nhl.com/video/sjs-nyi-barzal-scores-ppg-against-yaroslav-askarov-6409296041112"
-        }
-      ]
-    },
-    {
-      "gameId": "2026020461",
-      "homeTeam": "STL",
-      "awayTeam": "CHI",
-      "homeScore": 3,
-      "awayScore": 0,
-      "gameState": "OFF",
-      "periodType": "REG",
-      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409300849112",
-      "goals": [
-        {
-          "period": 1,
-          "periodType": "REG",
-          "timeInPeriod": "11:28",
-          "teamAbbrev": "STL",
-          "scorer": "Jimmy Snuggerud",
-          "scorerSeasonTotal": 15,
-          "assists": [
-            "Logan Mailloux",
-            "Robert Thomas"
-          ],
-          "homeScore": 1,
-          "awayScore": 0,
-          "strength": "EV",
-          "emptyNet": false,
-          "shotType": "backhand",
-          "videoId": "6409294419112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409294419112",
-          "fallbackUrl": "https://nhl.com/video/chi-stl-snuggerud-scores-goal-against-drew-commesso-6409294419112"
-        },
-        {
-          "period": 2,
-          "periodType": "REG",
-          "timeInPeriod": "17:28",
-          "teamAbbrev": "STL",
-          "scorer": "Pius Suter",
-          "scorerSeasonTotal": 6,
-          "assists": [
-            "Jimmy Snuggerud",
-            "Philip Broberg"
-          ],
-          "homeScore": 2,
-          "awayScore": 0,
-          "strength": "PP",
-          "emptyNet": false,
-          "shotType": "backhand",
-          "videoId": "6409298740112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409298740112",
-          "fallbackUrl": "https://nhl.com/video/chi-stl-suter-scores-ppg-against-drew-commesso-6409298740112"
-        },
-        {
-          "period": 3,
-          "periodType": "REG",
-          "timeInPeriod": "18:38",
-          "teamAbbrev": "STL",
-          "scorer": "Jimmy Snuggerud",
-          "scorerSeasonTotal": 16,
-          "assists": [
-            "Robert Thomas"
-          ],
-          "homeScore": 3,
-          "awayScore": 0,
-          "strength": "EN",
-          "emptyNet": true,
-          "shotType": "snap",
-          "videoId": "6409300837112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409300837112",
-          "fallbackUrl": "https://nhl.com/video/chi-stl-snuggerud-scores-empty-net-goal-6409300837112"
-        }
-      ]
-    },
-    {
-      "gameId": "2026020462",
-      "homeTeam": "VAN",
-      "awayTeam": "BUF",
-      "homeScore": 4,
-      "awayScore": 6,
-      "gameState": "OFF",
-      "periodType": "REG",
-      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409303615112",
-      "goals": [
-        {
-          "period": 1,
-          "periodType": "REG",
-          "timeInPeriod": "08:11",
-          "teamAbbrev": "BUF",
-          "scorer": "Konsta Helenius",
-          "scorerSeasonTotal": 2,
-          "assists": [
-            "Owen Power",
-            "Jason Zucker"
-          ],
-          "homeScore": 0,
-          "awayScore": 1,
-          "strength": "EV",
-          "emptyNet": false,
-          "shotType": "tip-in",
-          "videoId": "6409296949112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409296949112",
-          "fallbackUrl": "https://nhl.com/video/buf-van-helenius-scores-goal-against-leevi-merilainen-6409296949112"
-        },
-        {
-          "period": 1,
-          "periodType": "REG",
-          "timeInPeriod": "15:42",
-          "teamAbbrev": "VAN",
-          "scorer": "Liam Ohgren",
-          "scorerSeasonTotal": 8,
-          "assists": [
-            "Jonathan Lekkerimäki"
-          ],
-          "homeScore": 1,
-          "awayScore": 1,
-          "strength": "EV",
-          "emptyNet": false,
-          "shotType": "wrist",
-          "videoId": "6409297639112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409297639112",
-          "fallbackUrl": "https://nhl.com/video/buf-van-ohgren-scores-goal-against-colten-ellis-6409297639112"
-        },
-        {
-          "period": 1,
-          "periodType": "REG",
-          "timeInPeriod": "17:31",
-          "teamAbbrev": "VAN",
-          "scorer": "Marco Rossi",
-          "scorerSeasonTotal": 7,
-          "assists": [
-            "Jamie Oleksiak",
-            "Brock Boeser"
-          ],
-          "homeScore": 2,
-          "awayScore": 1,
-          "strength": "EV",
-          "emptyNet": false,
-          "shotType": "snap",
-          "videoId": "6409297968112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409297968112",
-          "fallbackUrl": "https://nhl.com/video/buf-van-rossi-scores-goal-against-colten-ellis-6409297968112"
-        },
-        {
-          "period": 1,
-          "periodType": "REG",
-          "timeInPeriod": "19:31",
-          "teamAbbrev": "VAN",
-          "scorer": "Jonathan Lekkerimäki",
-          "scorerSeasonTotal": 8,
-          "assists": [
-            "Liam Ohgren",
-            "Ty Mueller"
-          ],
-          "homeScore": 3,
-          "awayScore": 1,
-          "strength": "EV",
-          "emptyNet": false,
-          "shotType": "wrist",
-          "videoId": "6409299355112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409299355112",
-          "fallbackUrl": "https://nhl.com/video/buf-van-lekkerimaki-scores-goal-against-colten-ellis-6409299355112"
-        },
-        {
-          "period": 2,
-          "periodType": "REG",
-          "timeInPeriod": "01:16",
-          "teamAbbrev": "BUF",
-          "scorer": "Rasmus Dahlin",
-          "scorerSeasonTotal": 7,
-          "assists": [
-            "Jack Quinn",
-            "Zach Benson"
-          ],
-          "homeScore": 3,
-          "awayScore": 2,
-          "strength": "PP",
-          "emptyNet": false,
-          "shotType": "snap",
-          "videoId": "6409298184112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409298184112",
-          "fallbackUrl": "https://nhl.com/video/buf-van-dahlin-scores-ppg-against-leevi-merilainen-6409298184112"
-        },
-        {
-          "period": 2,
-          "periodType": "REG",
-          "timeInPeriod": "04:02",
-          "teamAbbrev": "BUF",
-          "scorer": "Josh Norris",
-          "scorerSeasonTotal": 8,
-          "assists": [
-            "Jack Quinn",
-            "Owen Power"
-          ],
-          "homeScore": 3,
-          "awayScore": 3,
-          "strength": "EV",
-          "emptyNet": false,
-          "shotType": "wrist",
-          "videoId": "6409298676112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409298676112",
-          "fallbackUrl": "https://nhl.com/video/buf-van-norris-scores-goal-against-leevi-merilainen-6409298676112"
-        },
-        {
-          "period": 2,
-          "periodType": "REG",
-          "timeInPeriod": "07:54",
-          "teamAbbrev": "BUF",
-          "scorer": "Zach Benson",
-          "scorerSeasonTotal": 7,
-          "assists": [
-            "Jiri Kulich",
-            "Louis Crevier"
-          ],
-          "homeScore": 3,
-          "awayScore": 4,
-          "strength": "EV",
-          "emptyNet": false,
-          "shotType": "wrist",
-          "videoId": "6409301131112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409301131112",
-          "fallbackUrl": "https://nhl.com/video/buf-van-benson-scores-goal-against-leevi-merilainen-6409301131112"
-        },
-        {
-          "period": 3,
-          "periodType": "REG",
-          "timeInPeriod": "01:40",
-          "teamAbbrev": "BUF",
-          "scorer": "Owen Power",
-          "scorerSeasonTotal": 4,
-          "assists": [
-            "Olen Zellweger",
-            "Zach Benson"
-          ],
-          "homeScore": 3,
-          "awayScore": 5,
-          "strength": "EV",
-          "emptyNet": false,
-          "shotType": "backhand",
-          "videoId": "6409301591112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409301591112",
-          "fallbackUrl": "https://nhl.com/video/buf-van-power-scores-goal-against-leevi-merilainen-6409301591112"
-        },
-        {
-          "period": 3,
-          "periodType": "REG",
-          "timeInPeriod": "04:42",
-          "teamAbbrev": "VAN",
-          "scorer": "Jonathan Lekkerimäki",
-          "scorerSeasonTotal": 9,
-          "assists": [
-            "Jake DeBrusk",
-            "Filip Hronek"
-          ],
-          "homeScore": 4,
-          "awayScore": 5,
-          "strength": "PP",
-          "emptyNet": false,
-          "shotType": "wrist",
-          "videoId": "6409299705112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409299705112",
-          "fallbackUrl": "https://nhl.com/video/buf-van-lekkerimaki-scores-ppg-against-colten-ellis-6409299705112"
-        },
-        {
-          "period": 3,
-          "periodType": "REG",
-          "timeInPeriod": "19:20",
-          "teamAbbrev": "BUF",
-          "scorer": "Zach Benson",
-          "scorerSeasonTotal": 8,
-          "assists": [],
-          "homeScore": 4,
-          "awayScore": 6,
-          "strength": "EN",
-          "emptyNet": true,
-          "shotType": "tip-in",
-          "videoId": "6409303223112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409303223112",
-          "fallbackUrl": "https://nhl.com/video/buf-van-benson-scores-empty-net-goal-6409303223112"
-        }
-      ]
-    },
-    {
-      "gameId": "2026020463",
-      "homeTeam": "ANA",
-      "awayTeam": "SEA",
-      "homeScore": 7,
-      "awayScore": 4,
-      "gameState": "OFF",
-      "periodType": "REG",
-      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409305250112",
-      "goals": [
-        {
-          "period": 1,
-          "periodType": "REG",
-          "timeInPeriod": "04:42",
-          "teamAbbrev": "ANA",
-          "scorer": "Drew Helleson",
-          "scorerSeasonTotal": 1,
-          "assists": [
-            "Mikael Granlund",
-            "Alex Killorn"
-          ],
-          "homeScore": 1,
-          "awayScore": 0,
-          "strength": "EV",
-          "emptyNet": false,
-          "shotType": "slap",
-          "videoId": "6409299087112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409299087112",
-          "fallbackUrl": "https://nhl.com/video/sea-ana-helleson-scores-goal-against-joey-daccord-6409299087112"
-        },
-        {
-          "period": 1,
-          "periodType": "REG",
-          "timeInPeriod": "08:56",
-          "teamAbbrev": "ANA",
-          "scorer": "Cutter Gauthier",
-          "scorerSeasonTotal": 25,
-          "assists": [
-            "Leo Carlsson"
-          ],
-          "homeScore": 2,
-          "awayScore": 0,
-          "strength": "EV",
-          "emptyNet": false,
-          "shotType": "snap",
-          "videoId": "6409298690112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409298690112",
-          "fallbackUrl": "https://nhl.com/video/sea-ana-gauthier-scores-goal-against-joey-daccord-6409298690112"
-        },
-        {
-          "period": 1,
-          "periodType": "REG",
-          "timeInPeriod": "11:42",
-          "teamAbbrev": "SEA",
-          "scorer": "Brandon Montour",
-          "scorerSeasonTotal": 6,
-          "assists": [
-            "Chandler Stephenson"
-          ],
-          "homeScore": 2,
-          "awayScore": 1,
-          "strength": "EV",
-          "emptyNet": false,
-          "shotType": "slap",
-          "videoId": "6409300937112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409300937112",
-          "fallbackUrl": "https://nhl.com/video/sea-ana-montour-scores-goal-against-lukas-dostal-6409300937112"
-        },
-        {
-          "period": 1,
-          "periodType": "REG",
-          "timeInPeriod": "18:40",
-          "teamAbbrev": "ANA",
-          "scorer": "Troy Terry",
-          "scorerSeasonTotal": 1,
-          "assists": [
-            "Alex Killorn",
-            "Tristan Luneau"
-          ],
-          "homeScore": 3,
-          "awayScore": 1,
-          "strength": "EV",
-          "emptyNet": false,
-          "shotType": "wrist",
-          "videoId": "6409299306112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409299306112",
-          "fallbackUrl": "https://nhl.com/video/sea-ana-terry-scores-goal-against-joey-daccord-6409299306112"
-        },
-        {
-          "period": 1,
-          "periodType": "REG",
-          "timeInPeriod": "19:21",
-          "teamAbbrev": "SEA",
-          "scorer": "Chandler Stephenson",
-          "scorerSeasonTotal": 3,
-          "assists": [
-            "Frederick Gaudreau",
-            "Jordan Eberle"
-          ],
-          "homeScore": 3,
-          "awayScore": 2,
-          "strength": "EV",
-          "emptyNet": false,
-          "shotType": "snap",
-          "videoId": "6409301659112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409301659112",
-          "fallbackUrl": "https://nhl.com/video/sea-ana-stephenson-scores-goal-against-lukas-dostal-6409301659112"
-        },
-        {
-          "period": 2,
-          "periodType": "REG",
-          "timeInPeriod": "07:29",
-          "teamAbbrev": "ANA",
-          "scorer": "Stian Solberg",
-          "scorerSeasonTotal": 4,
-          "assists": [
-            "Frank Vatrano"
-          ],
-          "homeScore": 4,
-          "awayScore": 2,
-          "strength": "EV",
-          "emptyNet": false,
-          "shotType": "slap",
-          "videoId": "6409301021112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409301021112",
-          "fallbackUrl": "https://nhl.com/video/sea-ana-solberg-scores-goal-against-joey-daccord-6409301021112"
-        },
-        {
-          "period": 2,
-          "periodType": "REG",
-          "timeInPeriod": "07:56",
-          "teamAbbrev": "SEA",
-          "scorer": "Matthew Wood",
-          "scorerSeasonTotal": 3,
-          "assists": [
-            "Brandon Montour",
-            "Jagger Firkus"
-          ],
-          "homeScore": 4,
-          "awayScore": 3,
-          "strength": "EV",
-          "emptyNet": false,
-          "shotType": "backhand",
-          "videoId": "6409301787112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409301787112",
-          "fallbackUrl": "https://nhl.com/video/sea-ana-wood-scores-goal-against-lukas-dostal-6409301787112"
-        },
-        {
-          "period": 2,
-          "periodType": "REG",
-          "timeInPeriod": "11:35",
-          "teamAbbrev": "ANA",
-          "scorer": "Beckett Sennecke",
-          "scorerSeasonTotal": 15,
-          "assists": [
-            "Jackson LaCombe",
-            "Lukas Dostal"
-          ],
-          "homeScore": 5,
-          "awayScore": 3,
-          "strength": "PP",
-          "emptyNet": false,
-          "shotType": "snap",
-          "videoId": "6409302113112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409302113112",
-          "fallbackUrl": "https://nhl.com/video/sea-ana-sennecke-scores-ppg-against-joey-daccord-6409302113112"
-        },
-        {
-          "period": 3,
-          "periodType": "REG",
-          "timeInPeriod": "03:36",
-          "teamAbbrev": "SEA",
-          "scorer": "Ryan Lindgren",
-          "scorerSeasonTotal": 1,
-          "assists": [
-            "Ville Ottavainen",
-            "Matthew Wood"
-          ],
-          "homeScore": 5,
-          "awayScore": 4,
-          "strength": "EV",
-          "emptyNet": false,
-          "shotType": "snap",
-          "videoId": "6409306691112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409306691112",
-          "fallbackUrl": "https://nhl.com/video/sea-ana-lindgren-scores-goal-against-lukas-dostal-6409306691112"
-        },
-        {
-          "period": 3,
-          "periodType": "REG",
-          "timeInPeriod": "09:21",
-          "teamAbbrev": "ANA",
-          "scorer": "Judd Caulfield",
-          "scorerSeasonTotal": 6,
-          "assists": [
-            "Tristan Luneau",
-            "Stian Solberg"
-          ],
-          "homeScore": 6,
-          "awayScore": 4,
-          "strength": "EV",
-          "emptyNet": false,
-          "shotType": "snap",
-          "videoId": "6409306119112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409306119112",
-          "fallbackUrl": "https://nhl.com/video/sea-ana-caulfield-scores-goal-against-joey-daccord-6409306119112"
-        },
-        {
-          "period": 3,
-          "periodType": "REG",
-          "timeInPeriod": "15:03",
-          "teamAbbrev": "ANA",
-          "scorer": "Mikael Granlund",
-          "scorerSeasonTotal": 9,
-          "assists": [
-            "Cutter Gauthier",
-            "Jackson LaCombe"
-          ],
-          "homeScore": 7,
-          "awayScore": 4,
-          "strength": "PP",
-          "emptyNet": false,
-          "shotType": "snap",
-          "videoId": "6409307196112",
-          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409307196112",
-          "fallbackUrl": "https://nhl.com/video/sea-ana-granlund-scores-ppg-against-joey-daccord-6409307196112"
-        }
-      ]
-    },
     {
       "gameId": "2026020464",
       "homeTeam": "BOS",
@@ -1007,6 +388,1328 @@
           "videoId": "6409326411112",
           "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409326411112",
           "fallbackUrl": "https://nhl.com/video/cbj-nsh-nichushkin-scores-goal-against-juuse-saros-6409326411112"
+        }
+      ]
+    },
+    {
+      "gameId": "2026020467",
+      "homeTeam": "PIT",
+      "awayTeam": "NJD",
+      "homeScore": 4,
+      "awayScore": 7,
+      "gameState": "OFF",
+      "periodType": "REG",
+      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409328960112",
+      "goals": [
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "03:01",
+          "teamAbbrev": "NJD",
+          "scorer": "Jack Hughes",
+          "scorerSeasonTotal": 14,
+          "assists": [],
+          "homeScore": 0,
+          "awayScore": 1,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409323215112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409323215112",
+          "fallbackUrl": "https://nhl.com/video/njd-pit-hughes-scores-goal-against-arturs-silovs-6409323215112"
+        },
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "13:10",
+          "teamAbbrev": "NJD",
+          "scorer": "Arseny Gritsyuk",
+          "scorerSeasonTotal": 11,
+          "assists": [
+            "Nico Hischier"
+          ],
+          "homeScore": 0,
+          "awayScore": 2,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "backhand",
+          "videoId": "6409323243112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409323243112",
+          "fallbackUrl": "https://nhl.com/video/njd-pit-gritsyuk-scores-goal-against-arturs-silovs-6409323243112"
+        },
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "13:44",
+          "teamAbbrev": "NJD",
+          "scorer": "Luke Evangelista",
+          "scorerSeasonTotal": 6,
+          "assists": [
+            "Arseny Gritsyuk"
+          ],
+          "homeScore": 0,
+          "awayScore": 3,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "tip-in",
+          "videoId": "6409325384112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409325384112",
+          "fallbackUrl": "https://nhl.com/video/njd-pit-evangelista-scores-goal-against-arturs-silovs-6409325384112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "09:25",
+          "teamAbbrev": "PIT",
+          "scorer": "Rickard Rakell",
+          "scorerSeasonTotal": 10,
+          "assists": [
+            "Connor Dewar",
+            "Trevor van Riemsdyk"
+          ],
+          "homeScore": 1,
+          "awayScore": 3,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409325945112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409325945112",
+          "fallbackUrl": "https://nhl.com/video/njd-pit-rakell-scores-goal-against-jake-allen-6409325945112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "09:59",
+          "teamAbbrev": "PIT",
+          "scorer": "Sidney Crosby",
+          "scorerSeasonTotal": 7,
+          "assists": [
+            "Kris Letang",
+            "Evgeni Malkin"
+          ],
+          "homeScore": 2,
+          "awayScore": 3,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "deflected",
+          "videoId": "6409326247112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409326247112",
+          "fallbackUrl": "https://nhl.com/video/njd-pit-crosby-scores-goal-against-jake-allen-6409326247112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "04:15",
+          "teamAbbrev": "NJD",
+          "scorer": "Connor Brown",
+          "scorerSeasonTotal": 11,
+          "assists": [
+            "Timo Meier",
+            "Jack Hughes"
+          ],
+          "homeScore": 2,
+          "awayScore": 4,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "backhand",
+          "videoId": "6409328614112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409328614112",
+          "fallbackUrl": "https://nhl.com/video/njd-pit-brown-scores-goal-against-arturs-silovs-6409328614112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "05:52",
+          "teamAbbrev": "PIT",
+          "scorer": "Rutger McGroarty",
+          "scorerSeasonTotal": 2,
+          "assists": [
+            "Erik Karlsson",
+            "Ville Koivunen"
+          ],
+          "homeScore": 3,
+          "awayScore": 4,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409328234112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409328234112",
+          "fallbackUrl": "https://nhl.com/video/njd-pit-mcgroarty-scores-goal-against-jake-allen-6409328234112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "06:31",
+          "teamAbbrev": "PIT",
+          "scorer": "Tommy Novak",
+          "scorerSeasonTotal": 11,
+          "assists": [
+            "Kaedan Korczak",
+            "Ben Kindel"
+          ],
+          "homeScore": 4,
+          "awayScore": 4,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "tip-in",
+          "videoId": "6409328033112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409328033112",
+          "fallbackUrl": "https://nhl.com/video/njd-pit-novak-scores-goal-against-jake-allen-6409328033112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "09:02",
+          "teamAbbrev": "NJD",
+          "scorer": "Jack Hughes",
+          "scorerSeasonTotal": 15,
+          "assists": [
+            "Nico Hischier",
+            "Arseny Gritsyuk"
+          ],
+          "homeScore": 4,
+          "awayScore": 5,
+          "strength": "PP",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409327655112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409327655112",
+          "fallbackUrl": "https://nhl.com/video/njd-pit-hughes-scores-ppg-against-arturs-silovs-6409327655112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "17:55",
+          "teamAbbrev": "NJD",
+          "scorer": "Connor Brown",
+          "scorerSeasonTotal": 12,
+          "assists": [
+            "Jack Hughes"
+          ],
+          "homeScore": 4,
+          "awayScore": 6,
+          "strength": "EN",
+          "emptyNet": true,
+          "shotType": "wrist",
+          "videoId": "6409329728112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409329728112",
+          "fallbackUrl": "https://nhl.com/video/njd-pit-brown-scores-empty-net-goal-6409329728112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "18:11",
+          "teamAbbrev": "NJD",
+          "scorer": "Luke Evangelista",
+          "scorerSeasonTotal": 7,
+          "assists": [
+            "Cody Glass",
+            "Dougie Hamilton"
+          ],
+          "homeScore": 4,
+          "awayScore": 7,
+          "strength": "EN",
+          "emptyNet": true,
+          "shotType": "wrist",
+          "videoId": "6409328555112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409328555112",
+          "fallbackUrl": "https://nhl.com/video/njd-pit-evangelista-scores-empty-net-goal-6409328555112"
+        }
+      ]
+    },
+    {
+      "gameId": "2026020468",
+      "homeTeam": "CGY",
+      "awayTeam": "WSH",
+      "homeScore": 3,
+      "awayScore": 10,
+      "gameState": "OFF",
+      "periodType": "REG",
+      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409328683112",
+      "goals": [
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "00:43",
+          "teamAbbrev": "WSH",
+          "scorer": "Pierre-Luc Dubois",
+          "scorerSeasonTotal": 8,
+          "assists": [
+            "Aliaksei Protas",
+            "Vincent Desharnais"
+          ],
+          "homeScore": 0,
+          "awayScore": 1,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409325400112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409325400112",
+          "fallbackUrl": "https://nhl.com/video/wsh-cgy-dubois-scores-goal-against-devin-cooley-6409325400112"
+        },
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "06:47",
+          "teamAbbrev": "WSH",
+          "scorer": "Ryan Leonard",
+          "scorerSeasonTotal": 11,
+          "assists": [
+            "Cole Hutson",
+            "Ilya Protas"
+          ],
+          "homeScore": 0,
+          "awayScore": 2,
+          "strength": "PP",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409325497112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409325497112",
+          "fallbackUrl": "https://nhl.com/video/wsh-cgy-leonard-scores-ppg-against-devin-cooley-6409325497112"
+        },
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "09:32",
+          "teamAbbrev": "WSH",
+          "scorer": "Ilya Protas",
+          "scorerSeasonTotal": 4,
+          "assists": [
+            "Tom Wilson",
+            "Ryan Leonard"
+          ],
+          "homeScore": 0,
+          "awayScore": 3,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "backhand",
+          "videoId": "6409325812112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409325812112",
+          "fallbackUrl": "https://nhl.com/video/wsh-cgy-protas-scores-goal-against-devin-cooley-6409325812112"
+        },
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "13:52",
+          "teamAbbrev": "WSH",
+          "scorer": "Dylan Strome",
+          "scorerSeasonTotal": 6,
+          "assists": [
+            "Cole Hutson",
+            "Alex Ovechkin"
+          ],
+          "homeScore": 0,
+          "awayScore": 4,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409326592112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409326592112",
+          "fallbackUrl": "https://nhl.com/video/wsh-cgy-strome-scores-goal-against-devin-cooley-6409326592112"
+        },
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "15:00",
+          "teamAbbrev": "CGY",
+          "scorer": "Martin Pospisil",
+          "scorerSeasonTotal": 5,
+          "assists": [
+            "Simon Nemec",
+            "Matvei Gridin"
+          ],
+          "homeScore": 1,
+          "awayScore": 4,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "tip-in",
+          "videoId": "6409326496112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409326496112",
+          "fallbackUrl": "https://nhl.com/video/wsh-cgy-pospisil-scores-goal-against-logan-thompson-6409326496112"
+        },
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "16:14",
+          "teamAbbrev": "CGY",
+          "scorer": "Maxim Tsyplakov",
+          "scorerSeasonTotal": 2,
+          "assists": [
+            "Jonathan Castagna"
+          ],
+          "homeScore": 2,
+          "awayScore": 4,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "backhand",
+          "videoId": "6409324659112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409324659112",
+          "fallbackUrl": "https://nhl.com/video/wsh-cgy-tsyplakov-scores-goal-against-logan-thompson-6409324659112"
+        },
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "18:19",
+          "teamAbbrev": "WSH",
+          "scorer": "Boone Jenner",
+          "scorerSeasonTotal": 11,
+          "assists": [
+            "Justin Sourdif",
+            "Matt Roy"
+          ],
+          "homeScore": 2,
+          "awayScore": 5,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409327088112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409327088112",
+          "fallbackUrl": "https://nhl.com/video/wsh-cgy-jenner-scores-goal-against-dustin-wolf-6409327088112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "05:31",
+          "teamAbbrev": "WSH",
+          "scorer": "Tom Wilson",
+          "scorerSeasonTotal": 4,
+          "assists": [],
+          "homeScore": 2,
+          "awayScore": 6,
+          "strength": "SH",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409326436112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409326436112",
+          "fallbackUrl": "https://nhl.com/video/wsh-cgy-wilson-scores-shg-against-dustin-wolf-6409326436112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "06:19",
+          "teamAbbrev": "WSH",
+          "scorer": "Boone Jenner",
+          "scorerSeasonTotal": 12,
+          "assists": [
+            "Alex Tuch"
+          ],
+          "homeScore": 2,
+          "awayScore": 7,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409327997112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409327997112",
+          "fallbackUrl": "https://nhl.com/video/wsh-cgy-jenner-scores-goal-against-dustin-wolf-6409327997112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "13:03",
+          "teamAbbrev": "WSH",
+          "scorer": "Dylan Strome",
+          "scorerSeasonTotal": 7,
+          "assists": [
+            "Jack St. Ivany",
+            "Cole Hutson"
+          ],
+          "homeScore": 2,
+          "awayScore": 8,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409327252112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409327252112",
+          "fallbackUrl": "https://nhl.com/video/wsh-cgy-strome-scores-goal-against-dustin-wolf-6409327252112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "19:13",
+          "teamAbbrev": "WSH",
+          "scorer": "Alex Ovechkin",
+          "scorerSeasonTotal": 2,
+          "assists": [
+            "Cole Hutson",
+            "Dylan Strome"
+          ],
+          "homeScore": 2,
+          "awayScore": 9,
+          "strength": "PP",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409327638112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409327638112",
+          "fallbackUrl": "https://nhl.com/video/wsh-cgy-ovechkin-scores-goal-against-dustin-wolf-6409327638112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "07:40",
+          "teamAbbrev": "WSH",
+          "scorer": "Ethen Frank",
+          "scorerSeasonTotal": 1,
+          "assists": [],
+          "homeScore": 2,
+          "awayScore": 10,
+          "strength": "SH",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409327964112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409327964112",
+          "fallbackUrl": "https://nhl.com/video/wsh-cgy-frank-scores-shg-against-dustin-wolf-6409327964112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "10:48",
+          "teamAbbrev": "CGY",
+          "scorer": "Jake Middleton",
+          "scorerSeasonTotal": 3,
+          "assists": [
+            "Joel Farabee"
+          ],
+          "homeScore": 3,
+          "awayScore": 10,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "slap",
+          "videoId": "6409328060112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409328060112",
+          "fallbackUrl": "https://nhl.com/video/wsh-cgy-middleton-scores-goal-against-logan-thompson-6409328060112"
+        }
+      ]
+    },
+    {
+      "gameId": "2026020469",
+      "homeTeam": "OTT",
+      "awayTeam": "TBL",
+      "homeScore": 4,
+      "awayScore": 0,
+      "gameState": "OFF",
+      "periodType": "REG",
+      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409334052112",
+      "goals": [
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "17:28",
+          "teamAbbrev": "OTT",
+          "scorer": "Tyler Kleven",
+          "scorerSeasonTotal": 3,
+          "assists": [
+            "Tim Stützle",
+            "Dylan Cozens"
+          ],
+          "homeScore": 1,
+          "awayScore": 0,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409330611112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409330611112",
+          "fallbackUrl": "https://nhl.com/video/tbl-ott-kleven-scores-goal-against-andrei-vasilevskiy-6409330611112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "01:33",
+          "teamAbbrev": "OTT",
+          "scorer": "Dylan Cozens",
+          "scorerSeasonTotal": 8,
+          "assists": [
+            "Tim Stützle",
+            "Thomas Chabot"
+          ],
+          "homeScore": 2,
+          "awayScore": 0,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409331614112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409331614112",
+          "fallbackUrl": "https://nhl.com/video/tbl-ott-cozens-scores-goal-against-andrei-vasilevskiy-6409331614112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "05:25",
+          "teamAbbrev": "OTT",
+          "scorer": "Jake Sanderson",
+          "scorerSeasonTotal": 2,
+          "assists": [],
+          "homeScore": 3,
+          "awayScore": 0,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409333858112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409333858112",
+          "fallbackUrl": "https://nhl.com/video/tbl-ott-sanderson-scores-goal-against-andrei-vasilevskiy-6409333858112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "12:03",
+          "teamAbbrev": "OTT",
+          "scorer": "Nick Cousins",
+          "scorerSeasonTotal": 4,
+          "assists": [
+            "Hayden Hodgson"
+          ],
+          "homeScore": 4,
+          "awayScore": 0,
+          "strength": "EN",
+          "emptyNet": true,
+          "shotType": "wrist",
+          "videoId": "6409335477112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409335477112",
+          "fallbackUrl": "https://nhl.com/video/tbl-ott-cousins-scores-empty-net-goal-6409335477112"
+        }
+      ]
+    },
+    {
+      "gameId": "2026020470",
+      "homeTeam": "NYR",
+      "awayTeam": "COL",
+      "homeScore": 3,
+      "awayScore": 4,
+      "gameState": "OFF",
+      "periodType": "OT",
+      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409336089112",
+      "goals": [
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "16:08",
+          "teamAbbrev": "COL",
+          "scorer": "Brent Burns",
+          "scorerSeasonTotal": 1,
+          "assists": [
+            "Gabriel Landeskog",
+            "Martin Necas"
+          ],
+          "homeScore": 0,
+          "awayScore": 1,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409330790112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409330790112",
+          "fallbackUrl": "https://nhl.com/video/col-nyr-burns-scores-goal-against-joonas-korpisalo-6409330790112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "09:31",
+          "teamAbbrev": "NYR",
+          "scorer": "Will Cuylle",
+          "scorerSeasonTotal": 9,
+          "assists": [
+            "Jaroslav Chmelar",
+            "Noah Laba"
+          ],
+          "homeScore": 1,
+          "awayScore": 1,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409333272112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409333272112",
+          "fallbackUrl": "https://nhl.com/video/col-nyr-cuylle-scores-goal-against-scott-wedgewood-6409333272112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "10:58",
+          "teamAbbrev": "NYR",
+          "scorer": "J.T. Miller",
+          "scorerSeasonTotal": 8,
+          "assists": [
+            "Sean Durzi",
+            "Vladislav Gavrikov"
+          ],
+          "homeScore": 2,
+          "awayScore": 1,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "tip-in",
+          "videoId": "6409333859112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409333859112",
+          "fallbackUrl": "https://nhl.com/video/col-nyr-miller-scores-goal-against-scott-wedgewood-6409333859112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "15:49",
+          "teamAbbrev": "COL",
+          "scorer": "Artturi Lehkonen",
+          "scorerSeasonTotal": 20,
+          "assists": [
+            "T.J. Hughes",
+            "Brock Nelson"
+          ],
+          "homeScore": 2,
+          "awayScore": 2,
+          "strength": "PP",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409333874112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409333874112",
+          "fallbackUrl": "https://nhl.com/video/col-nyr-lehkonen-scores-ppg-against-joonas-korpisalo-6409333874112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "16:25",
+          "teamAbbrev": "NYR",
+          "scorer": "Will Cuylle",
+          "scorerSeasonTotal": 10,
+          "assists": [
+            "Mika Zibanejad",
+            "Scott Morrow"
+          ],
+          "homeScore": 3,
+          "awayScore": 2,
+          "strength": "PP",
+          "emptyNet": false,
+          "shotType": "tip-in",
+          "videoId": "6409334073112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409334073112",
+          "fallbackUrl": "https://nhl.com/video/col-nyr-cuylle-scores-ppg-against-scott-wedgewood-6409334073112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "17:13",
+          "teamAbbrev": "COL",
+          "scorer": "T.J. Hughes",
+          "scorerSeasonTotal": 5,
+          "assists": [
+            "Brent Burns",
+            "Artturi Lehkonen"
+          ],
+          "homeScore": 3,
+          "awayScore": 3,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409334221112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409334221112",
+          "fallbackUrl": "https://nhl.com/video/col-nyr-hughes-scores-goal-against-joonas-korpisalo-6409334221112"
+        },
+        {
+          "period": 4,
+          "periodType": "OT",
+          "timeInPeriod": "03:43",
+          "teamAbbrev": "COL",
+          "scorer": "Nazem Kadri",
+          "scorerSeasonTotal": 8,
+          "assists": [],
+          "homeScore": 3,
+          "awayScore": 4,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409335885112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409335885112",
+          "fallbackUrl": "https://nhl.com/video/col-nyr-kadri-scores-goal-against-joonas-korpisalo-6409335885112"
+        }
+      ]
+    },
+    {
+      "gameId": "2026020471",
+      "homeTeam": "CAR",
+      "awayTeam": "TOR",
+      "homeScore": 4,
+      "awayScore": 3,
+      "gameState": "OFF",
+      "periodType": "OT",
+      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409336587112",
+      "goals": [
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "08:37",
+          "teamAbbrev": "TOR",
+          "scorer": "Nick Paul",
+          "scorerSeasonTotal": 4,
+          "assists": [
+            "Oliver Ekman-Larsson",
+            "Anthony Stolarz"
+          ],
+          "homeScore": 0,
+          "awayScore": 1,
+          "strength": "PP",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409331571112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409331571112",
+          "fallbackUrl": "https://nhl.com/video/tor-car-paul-scores-ppg-against-brandon-bussi-6409331571112"
+        },
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "10:18",
+          "teamAbbrev": "CAR",
+          "scorer": "Taylor Hall",
+          "scorerSeasonTotal": 5,
+          "assists": [
+            "Sebastian Aho",
+            "Shayne Gostisbehere"
+          ],
+          "homeScore": 1,
+          "awayScore": 1,
+          "strength": "PP",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409330300112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409330300112",
+          "fallbackUrl": "https://nhl.com/video/tor-car-hall-scores-ppg-against-anthony-stolarz-6409330300112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "14:31",
+          "teamAbbrev": "CAR",
+          "scorer": "Jackson Blake",
+          "scorerSeasonTotal": 10,
+          "assists": [
+            "K'Andre Miller"
+          ],
+          "homeScore": 2,
+          "awayScore": 1,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409334370112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409334370112",
+          "fallbackUrl": "https://nhl.com/video/tor-car-blake-scores-goal-against-anthony-stolarz-6409334370112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "17:08",
+          "teamAbbrev": "TOR",
+          "scorer": "Colton Sissons",
+          "scorerSeasonTotal": 4,
+          "assists": [
+            "Easton Cowan",
+            "Oliver Ekman-Larsson"
+          ],
+          "homeScore": 2,
+          "awayScore": 2,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409333189112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409333189112",
+          "fallbackUrl": "https://nhl.com/video/tor-car-sissons-scores-goal-against-brandon-bussi-6409333189112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "07:07",
+          "teamAbbrev": "TOR",
+          "scorer": "Brandon Duhaime",
+          "scorerSeasonTotal": 2,
+          "assists": [
+            "Dakota Mermis"
+          ],
+          "homeScore": 2,
+          "awayScore": 3,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409334496112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409334496112",
+          "fallbackUrl": "https://nhl.com/video/tor-car-duhaime-scores-goal-against-brandon-bussi-6409334496112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "12:40",
+          "teamAbbrev": "CAR",
+          "scorer": "Jordan Martinook",
+          "scorerSeasonTotal": 6,
+          "assists": [
+            "Jaccob Slavin",
+            "Jalen Chatfield"
+          ],
+          "homeScore": 3,
+          "awayScore": 3,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "deflected",
+          "videoId": "6409334802112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409334802112",
+          "fallbackUrl": "https://nhl.com/video/tor-car-martinook-scores-goal-against-anthony-stolarz-6409334802112"
+        },
+        {
+          "period": 4,
+          "periodType": "OT",
+          "timeInPeriod": "01:49",
+          "teamAbbrev": "CAR",
+          "scorer": "Shayne Gostisbehere",
+          "scorerSeasonTotal": 4,
+          "assists": [
+            "Sebastian Aho",
+            "Jackson Blake"
+          ],
+          "homeScore": 4,
+          "awayScore": 3,
+          "strength": "PP",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409335041112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409335041112",
+          "fallbackUrl": "https://nhl.com/video/tor-car-gostisbehere-scores-ppg-against-anthony-stolarz-6409335041112"
+        }
+      ]
+    },
+    {
+      "gameId": "2026020472",
+      "homeTeam": "VGK",
+      "awayTeam": "WPG",
+      "homeScore": 3,
+      "awayScore": 2,
+      "gameState": "OFF",
+      "periodType": "REG",
+      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409334153112",
+      "goals": [
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "04:03",
+          "teamAbbrev": "WPG",
+          "scorer": "Mark Scheifele",
+          "scorerSeasonTotal": 10,
+          "assists": [
+            "Kyle Connor",
+            "Gabriel Vilardi"
+          ],
+          "homeScore": 0,
+          "awayScore": 1,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409332968112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409332968112",
+          "fallbackUrl": "https://nhl.com/video/wpg-vgk-scheifele-scores-goal-against-carter-hart-6409332968112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "06:19",
+          "teamAbbrev": "WPG",
+          "scorer": "Cole Koepke",
+          "scorerSeasonTotal": 4,
+          "assists": [
+            "Isak Rosen"
+          ],
+          "homeScore": 0,
+          "awayScore": 2,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409332625112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409332625112",
+          "fallbackUrl": "https://nhl.com/video/wpg-vgk-koepke-scores-goal-against-carter-hart-6409332625112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "14:40",
+          "teamAbbrev": "VGK",
+          "scorer": "Raphael Lavoie",
+          "scorerSeasonTotal": 3,
+          "assists": [
+            "Marc Gatcomb",
+            "Brett Howden"
+          ],
+          "homeScore": 1,
+          "awayScore": 2,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409332893112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409332893112",
+          "fallbackUrl": "https://nhl.com/video/wpg-vgk-lavoie-scores-goal-against-nicolas-daws-6409332893112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "04:20",
+          "teamAbbrev": "VGK",
+          "scorer": "Mitch Marner",
+          "scorerSeasonTotal": 5,
+          "assists": [
+            "Trevor Connelly",
+            "Parker Wotherspoon"
+          ],
+          "homeScore": 2,
+          "awayScore": 2,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "deflected",
+          "videoId": "6409332729112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409332729112",
+          "fallbackUrl": "https://nhl.com/video/wpg-vgk-marner-scores-goal-against-nicolas-daws-6409332729112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "15:31",
+          "teamAbbrev": "VGK",
+          "scorer": "Tomas Hertl",
+          "scorerSeasonTotal": 12,
+          "assists": [
+            "Mitch Marner",
+            "Jack Eichel"
+          ],
+          "homeScore": 3,
+          "awayScore": 2,
+          "strength": "PP",
+          "emptyNet": false,
+          "shotType": "backhand",
+          "videoId": "6409334420112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409334420112",
+          "fallbackUrl": "https://nhl.com/video/wpg-vgk-hertl-scores-ppg-against-nicolas-daws-6409334420112"
+        }
+      ]
+    },
+    {
+      "gameId": "2026020473",
+      "homeTeam": "MIN",
+      "awayTeam": "PHI",
+      "homeScore": 2,
+      "awayScore": 1,
+      "gameState": "OFF",
+      "periodType": "REG",
+      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409335542112",
+      "goals": [
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "15:09",
+          "teamAbbrev": "MIN",
+          "scorer": "Maxim Shabanov",
+          "scorerSeasonTotal": 11,
+          "assists": [
+            "Quinn Hughes",
+            "Matt Boldy"
+          ],
+          "homeScore": 1,
+          "awayScore": 0,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "slap",
+          "videoId": "6409333748112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409333748112",
+          "fallbackUrl": "https://nhl.com/video/phi-min-shabanov-scores-goal-against-joseph-woll-6409333748112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "15:36",
+          "teamAbbrev": "PHI",
+          "scorer": "Travis Konecny",
+          "scorerSeasonTotal": 7,
+          "assists": [
+            "Matvei Michkov",
+            "Travis Sanheim"
+          ],
+          "homeScore": 1,
+          "awayScore": 1,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409334522112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409334522112",
+          "fallbackUrl": "https://nhl.com/video/phi-min-konecny-scores-goal-against-filip-gustavsson-6409334522112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "08:21",
+          "teamAbbrev": "MIN",
+          "scorer": "Bobby Brink",
+          "scorerSeasonTotal": 5,
+          "assists": [
+            "Matt Kiersted",
+            "Zach Bogosian"
+          ],
+          "homeScore": 2,
+          "awayScore": 1,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409336018112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409336018112",
+          "fallbackUrl": "https://nhl.com/video/phi-min-brink-scores-goal-against-joseph-woll-6409336018112"
+        }
+      ]
+    },
+    {
+      "gameId": "2026020474",
+      "homeTeam": "LAK",
+      "awayTeam": "UTA",
+      "homeScore": 4,
+      "awayScore": 1,
+      "gameState": "OFF",
+      "periodType": "REG",
+      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409340636112",
+      "goals": [
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "00:43",
+          "teamAbbrev": "LAK",
+          "scorer": "Trevor Moore",
+          "scorerSeasonTotal": 7,
+          "assists": [
+            "Brandt Clarke",
+            "Brian Dumoulin"
+          ],
+          "homeScore": 1,
+          "awayScore": 0,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409336198112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409336198112",
+          "fallbackUrl": "https://nhl.com/video/uta-lak-moore-scores-goal-against-karel-vejmelka-6409336198112"
+        },
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "01:58",
+          "teamAbbrev": "LAK",
+          "scorer": "Alex Turcotte",
+          "scorerSeasonTotal": 2,
+          "assists": [
+            "Cody Ceci",
+            "Andre Lee"
+          ],
+          "homeScore": 2,
+          "awayScore": 0,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "deflected",
+          "videoId": "6409335915112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409335915112",
+          "fallbackUrl": "https://nhl.com/video/uta-lak-turcotte-scores-goal-against-karel-vejmelka-6409335915112"
+        },
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "18:52",
+          "teamAbbrev": "LAK",
+          "scorer": "Andre Lee",
+          "scorerSeasonTotal": 4,
+          "assists": [
+            "Brian Dumoulin",
+            "Alex Turcotte"
+          ],
+          "homeScore": 3,
+          "awayScore": 0,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "tip-in",
+          "videoId": "6409335850112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409335850112",
+          "fallbackUrl": "https://nhl.com/video/uta-lak-lee-scores-goal-against-karel-vejmelka-6409335850112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "09:12",
+          "teamAbbrev": "LAK",
+          "scorer": "Adrian Kempe",
+          "scorerSeasonTotal": 8,
+          "assists": [
+            "Kevin Fiala",
+            "Artemi Panarin"
+          ],
+          "homeScore": 4,
+          "awayScore": 0,
+          "strength": "PP",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409337653112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409337653112",
+          "fallbackUrl": "https://nhl.com/video/uta-lak-kempe-scores-ppg-against-karel-vejmelka-6409337653112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "16:50",
+          "teamAbbrev": "UTA",
+          "scorer": "Zac Jones",
+          "scorerSeasonTotal": 3,
+          "assists": [
+            "Kevin Stenlund",
+            "MacKenzie Weegar"
+          ],
+          "homeScore": 4,
+          "awayScore": 1,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "slap",
+          "videoId": "6409338123112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409338123112",
+          "fallbackUrl": "https://nhl.com/video/uta-lak-jones-scores-goal-against-anton-forsberg-6409338123112"
+        }
+      ]
+    },
+    {
+      "gameId": "2026020475",
+      "homeTeam": "VAN",
+      "awayTeam": "DAL",
+      "homeScore": 2,
+      "awayScore": 5,
+      "gameState": "OFF",
+      "periodType": "REG",
+      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409339361112",
+      "goals": [
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "06:24",
+          "teamAbbrev": "DAL",
+          "scorer": "Miro Heiskanen",
+          "scorerSeasonTotal": 7,
+          "assists": [
+            "Wyatt Johnston"
+          ],
+          "homeScore": 0,
+          "awayScore": 1,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409334952112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409334952112",
+          "fallbackUrl": "https://nhl.com/video/dal-van-heiskanen-scores-goal-against-kevin-lankinen-6409334952112"
+        },
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "11:47",
+          "teamAbbrev": "DAL",
+          "scorer": "Roope Hintz",
+          "scorerSeasonTotal": 10,
+          "assists": [
+            "Jason Robertson",
+            "Arttu Hyry"
+          ],
+          "homeScore": 0,
+          "awayScore": 2,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409336630112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409336630112",
+          "fallbackUrl": "https://nhl.com/video/dal-van-hintz-scores-goal-against-kevin-lankinen-6409336630112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "01:57",
+          "teamAbbrev": "VAN",
+          "scorer": "Liam Ohgren",
+          "scorerSeasonTotal": 9,
+          "assists": [
+            "Marco Rossi",
+            "Filip Hronek"
+          ],
+          "homeScore": 1,
+          "awayScore": 2,
+          "strength": "PP",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409336662112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409336662112",
+          "fallbackUrl": "https://nhl.com/video/dal-van-ohgren-scores-ppg-against-jake-oettinger-6409336662112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "10:48",
+          "teamAbbrev": "DAL",
+          "scorer": "Mikko Rantanen",
+          "scorerSeasonTotal": 14,
+          "assists": [
+            "Thomas Harley",
+            "Wyatt Johnston"
+          ],
+          "homeScore": 1,
+          "awayScore": 3,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409337063112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409337063112",
+          "fallbackUrl": "https://nhl.com/video/dal-van-rantanen-scores-goal-against-kevin-lankinen-6409337063112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "15:22",
+          "teamAbbrev": "DAL",
+          "scorer": "Justin Hryckowian",
+          "scorerSeasonTotal": 3,
+          "assists": [
+            "Jason Robertson",
+            "Mikko Rantanen"
+          ],
+          "homeScore": 1,
+          "awayScore": 4,
+          "strength": "PP",
+          "emptyNet": false,
+          "shotType": "backhand",
+          "videoId": "6409338717112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409338717112",
+          "fallbackUrl": "https://nhl.com/video/dal-van-hryckowian-scores-ppg-against-kevin-lankinen-6409338717112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "04:35",
+          "teamAbbrev": "DAL",
+          "scorer": "Mikko Rantanen",
+          "scorerSeasonTotal": 15,
+          "assists": [
+            "Wyatt Johnston",
+            "Justin Hryckowian"
+          ],
+          "homeScore": 1,
+          "awayScore": 5,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "backhand",
+          "videoId": "6409338239112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409338239112",
+          "fallbackUrl": "https://nhl.com/video/dal-van-rantanen-scores-goal-against-kevin-lankinen-6409338239112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "05:43",
+          "teamAbbrev": "VAN",
+          "scorer": "Jonathan Lekkerimäki",
+          "scorerSeasonTotal": 10,
+          "assists": [
+            "Marco Rossi",
+            "Filip Hronek"
+          ],
+          "homeScore": 2,
+          "awayScore": 5,
+          "strength": "PP",
+          "emptyNet": false,
+          "shotType": "bat",
+          "videoId": "6409339246112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409339246112",
+          "fallbackUrl": "https://nhl.com/video/dal-van-lekkerimaki-scores-ppg-against-jake-oettinger-6409339246112"
         }
       ]
     }
