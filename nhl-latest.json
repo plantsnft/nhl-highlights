@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "fetchedAt": "2026-12-08T03:26:13Z",
+  "fetchedAt": "2026-12-08T04:41:27Z",
   "games": [
     {
       "gameId": "2026020476",
@@ -900,7 +900,7 @@
       "awayScore": 3,
       "gameState": "OFF",
       "periodType": "SO",
-      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409407755112",
+      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409409510112",
       "goals": [
         {
           "period": 1,
