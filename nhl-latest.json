@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "fetchedAt": "2026-12-13T05:33:07Z",
+  "fetchedAt": "2026-12-13T06:07:40Z",
   "games": [
     {
       "gameId": "2026020510",
@@ -1966,6 +1966,229 @@
           "videoId": "6409643861112",
           "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409643861112",
           "fallbackUrl": "https://nhl.com/video/wsh-col-wilson-scores-ppg-against-ilya-nabokov-6409643861112"
+        }
+      ]
+    },
+    {
+      "gameId": "2026020525",
+      "homeTeam": "LAK",
+      "awayTeam": "VAN",
+      "homeScore": 2,
+      "awayScore": 3,
+      "gameState": "OFF",
+      "periodType": "REG",
+      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409645783112",
+      "goals": [
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "05:28",
+          "teamAbbrev": "VAN",
+          "scorer": "Drew O'Connor",
+          "scorerSeasonTotal": 5,
+          "assists": [
+            "Ty Mueller",
+            "Linus Karlsson"
+          ],
+          "homeScore": 0,
+          "awayScore": 1,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409642625112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409642625112",
+          "fallbackUrl": "https://nhl.com/video/van-lak-o-connor-scores-goal-against-anton-forsberg-6409642625112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "00:42",
+          "teamAbbrev": "LAK",
+          "scorer": "Alex Laferriere",
+          "scorerSeasonTotal": 11,
+          "assists": [
+            "Adrian Kempe",
+            "Mikey Anderson"
+          ],
+          "homeScore": 1,
+          "awayScore": 1,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409643061112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409643061112",
+          "fallbackUrl": "https://nhl.com/video/van-lak-laferriere-scores-goal-against-kevin-lankinen-6409643061112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "06:28",
+          "teamAbbrev": "VAN",
+          "scorer": "Elias Pettersson",
+          "scorerSeasonTotal": 4,
+          "assists": [
+            "Elias Pettersson",
+            "Ty Mueller"
+          ],
+          "homeScore": 1,
+          "awayScore": 2,
+          "strength": "SH",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409643563112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409643563112",
+          "fallbackUrl": "https://nhl.com/video/van-lak-pettersson-d-scores-shg-against-anton-forsberg-6409643563112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "16:59",
+          "teamAbbrev": "LAK",
+          "scorer": "Adrian Kempe",
+          "scorerSeasonTotal": 9,
+          "assists": [
+            "Alex Laferriere",
+            "Artemi Panarin"
+          ],
+          "homeScore": 2,
+          "awayScore": 2,
+          "strength": "PP",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6409644150112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409644150112",
+          "fallbackUrl": "https://nhl.com/video/van-lak-kempe-scores-ppg-against-kevin-lankinen-6409644150112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "14:22",
+          "teamAbbrev": "VAN",
+          "scorer": "Marco Rossi",
+          "scorerSeasonTotal": 8,
+          "assists": [
+            "Jamie Oleksiak"
+          ],
+          "homeScore": 2,
+          "awayScore": 3,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409646358112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409646358112",
+          "fallbackUrl": "https://nhl.com/video/van-lak-rossi-scores-goal-against-anton-forsberg-6409646358112"
+        }
+      ]
+    },
+    {
+      "gameId": "2026020526",
+      "homeTeam": "SEA",
+      "awayTeam": "NSH",
+      "homeScore": 2,
+      "awayScore": 3,
+      "gameState": "OFF",
+      "periodType": "OT",
+      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409646082112",
+      "goals": [
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "02:53",
+          "teamAbbrev": "SEA",
+          "scorer": "Matthew Wood",
+          "scorerSeasonTotal": 5,
+          "assists": [
+            "Ryan Winterton",
+            "Jagger Firkus"
+          ],
+          "homeScore": 1,
+          "awayScore": 0,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409642137112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409642137112",
+          "fallbackUrl": "https://nhl.com/video/nsh-sea-wood-scores-goal-against-juuse-saros-6409642137112"
+        },
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "06:46",
+          "teamAbbrev": "NSH",
+          "scorer": "Mavrik Bourque",
+          "scorerSeasonTotal": 3,
+          "assists": [
+            "Steven Stamkos",
+            "Adam Wilsby"
+          ],
+          "homeScore": 1,
+          "awayScore": 1,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "tip-in",
+          "videoId": "6409641464112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409641464112",
+          "fallbackUrl": "https://nhl.com/video/nsh-sea-bourque-scores-goal-against-philipp-grubauer-6409641464112"
+        },
+        {
+          "period": 1,
+          "periodType": "REG",
+          "timeInPeriod": "14:58",
+          "teamAbbrev": "SEA",
+          "scorer": "Bobby McMann",
+          "scorerSeasonTotal": 4,
+          "assists": [
+            "Vince Dunn",
+            "Jordan Eberle"
+          ],
+          "homeScore": 2,
+          "awayScore": 1,
+          "strength": "PP",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409642547112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409642547112",
+          "fallbackUrl": "https://nhl.com/video/nsh-sea-mcmann-scores-ppg-against-juuse-saros-6409642547112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "16:38",
+          "teamAbbrev": "NSH",
+          "scorer": "Shane Wright",
+          "scorerSeasonTotal": 5,
+          "assists": [
+            "Filip Forsberg",
+            "Nicolas Hague"
+          ],
+          "homeScore": 2,
+          "awayScore": 2,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409646356112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409646356112",
+          "fallbackUrl": "https://nhl.com/video/nsh-sea-wright-scores-goal-against-philipp-grubauer-6409646356112"
+        },
+        {
+          "period": 4,
+          "periodType": "OT",
+          "timeInPeriod": "01:10",
+          "teamAbbrev": "NSH",
+          "scorer": "Alexander Kerfoot",
+          "scorerSeasonTotal": 4,
+          "assists": [
+            "Adam Wilsby",
+            "Steven Stamkos"
+          ],
+          "homeScore": 2,
+          "awayScore": 3,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6409646282112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409646282112",
+          "fallbackUrl": "https://nhl.com/video/nsh-sea-kerfoot-scores-goal-against-philipp-grubauer-6409646282112"
         }
       ]
     }
