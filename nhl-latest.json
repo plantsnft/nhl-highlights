@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "fetchedAt": "2026-12-21T21:58:54Z",
+  "fetchedAt": "2026-12-21T22:46:01Z",
   "games": [
     {
       "gameId": "2026020577",
@@ -1244,6 +1244,77 @@
           "videoId": "6409976740112",
           "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6409976740112",
           "fallbackUrl": "https://nhl.com/video/sea-col-kadri-scores-goal-6409976740112"
+        }
+      ]
+    },
+    {
+      "gameId": "2026020585",
+      "homeTeam": "TOR",
+      "awayTeam": "WSH",
+      "homeScore": 0,
+      "awayScore": 3,
+      "gameState": "OFF",
+      "periodType": "REG",
+      "recapUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6410008364112",
+      "goals": [
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "07:31",
+          "teamAbbrev": "WSH",
+          "scorer": "Ryan Leonard",
+          "scorerSeasonTotal": 14,
+          "assists": [
+            "Vincent Desharnais",
+            "Martin Fehérváry"
+          ],
+          "homeScore": 0,
+          "awayScore": 1,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "backhand",
+          "videoId": "6410005545112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6410005545112",
+          "fallbackUrl": "https://nhl.com/video/wsh-tor-leonard-scores-goal-against-sergei-bobrovsky-6410005545112"
+        },
+        {
+          "period": 2,
+          "periodType": "REG",
+          "timeInPeriod": "11:37",
+          "teamAbbrev": "WSH",
+          "scorer": "Justin Sourdif",
+          "scorerSeasonTotal": 5,
+          "assists": [
+            "Ivan Miroshnichenko",
+            "Vincent Desharnais"
+          ],
+          "homeScore": 0,
+          "awayScore": 2,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "wrist",
+          "videoId": "6410006340112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6410006340112",
+          "fallbackUrl": "https://nhl.com/video/wsh-tor-sourdif-scores-goal-against-sergei-bobrovsky-6410006340112"
+        },
+        {
+          "period": 3,
+          "periodType": "REG",
+          "timeInPeriod": "14:01",
+          "teamAbbrev": "WSH",
+          "scorer": "Ilya Protas",
+          "scorerSeasonTotal": 6,
+          "assists": [
+            "Alex Tuch"
+          ],
+          "homeScore": 0,
+          "awayScore": 3,
+          "strength": "EV",
+          "emptyNet": false,
+          "shotType": "snap",
+          "videoId": "6410006785112",
+          "embedUrl": "https://players.brightcove.net/6415718365001/EXtG1xJ7H_default/index.html?videoId=6410006785112",
+          "fallbackUrl": "https://nhl.com/video/wsh-tor-protas-scores-goal-against-sergei-bobrovsky-6410006785112"
         }
       ]
     }
